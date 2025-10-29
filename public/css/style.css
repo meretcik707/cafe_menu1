@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url('../images/cafe_back.jpg') no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+}
+
+/* Garaňkyradylan fon overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+/* Mazmun merkezi */
+.content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.category-buttons {
+    margin-top: 30px;
+}
+
+.btn-warning {
+    font-weight: 600;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+h1 a:hover {
+    color: #ffc107; /* sarymsy reňk */
+    transition: color 0.3s;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url('../images/cafe_back.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+/* Garaňkyradylan fon */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+/* Mazmun merkezi */
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Baş ýazgy */
+h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* Tekst ýazgy */
+p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* Menü düwmesi */
+.btn-menu {
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+/* Hover effekti — ýuwaş ýagty bolýar */
+.btn-menu:hover {
+    background-color: #ffc107;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.6);
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 8px;
+    padding: 0;
+}
+
+.pagination__item,
+.page-link {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 14px;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: 500;
+}
+
+.pagination__item:hover,
+.page-link:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.active .page-link {
+    background-color: #ffc107;
+    color: #000;
+    font-weight: bold;
+}
+.btn-outline-danger {
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+.btn-outline-danger:hover {
+    background-color: #ff6f61;
+    color: white;
+    transform: scale(1.05);
+}
